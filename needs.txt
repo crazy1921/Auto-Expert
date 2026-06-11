@@ -1,0 +1,12 @@
+Flask==2.3.3
+huggingface-hub
+gunicorn==20.1.0
+flask
+gunicorn
+requests
+beautifulsoup4
+lxml
+python-dotenv
+flask-wtf
+flask-bootstrap
+flask-login

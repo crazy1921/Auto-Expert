@@ -1,0 +1,9 @@
+# Hide the secret environment variables
+.env
+
+# Ignore your virtual environment folder
+myenv/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
